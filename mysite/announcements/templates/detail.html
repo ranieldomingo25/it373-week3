@@ -1,0 +1,15 @@
+<!-- announcements/templates/announcements/detail.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ announcement.title }}</title>
+</head>
+<body>
+    <h1>{{ announcement.title }}</h1>
+    <p>{{ announcement.content }}</p>
+    <p><strong>Date:</strong> {{ announcement.date }}</p>
+
+    <a href="{% url 'announcement_list' %}">← Back to list</a>
+</body>
+</html>

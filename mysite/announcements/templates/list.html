@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Announcements</title>
+</head>
+<body>
+    <h1>All Announcements</h1>
+
+    {% if announcements %}
+        <ul>
+        {% for announcement in announcements %}
+            <li>
+                <a href="{% url 'announcement_detail' announcement.id %}">
+                    {{ announcement.title }}
+                </a>
+                - {{ announcement.date }}
+            </li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>No announcements available.</p>
+    {% endif %}
+</body>
+</html>
